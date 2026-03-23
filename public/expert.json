@@ -1,0 +1,139 @@
+{
+  "ieltsModules": [
+    {
+      "id": "listening",
+      "title": "Listening",
+      "duration": "30 minutes",
+      "sections": [
+        {
+          "type": "Multiple Choice",
+          "timing": "~1 min per question",
+          "whatThisQuestionReallyTests": "Multiple Choice in Listening really tests your ability to catch specific details, opinions, and attitudes from spoken English under one-time playback pressure. It is not about memorising words – it is about real-time understanding while spotting distractors that sound right but are wrong.",
+          "timingStrategy": "You have roughly one minute per question. The real power move is using the 30-second pause before each recording to read every question and option thoroughly. Answer instantly during the audio and never go back – if you miss one, guess and stay locked into the speaker’s pace.",
+          "stepByStepMethod": "1. In the pause, read the stem and all options, underlining keywords plus likely distractors.\n2. Predict how the ideas might be paraphrased.\n3. Listen for those paraphrases, not exact words.\n4. Cross off options as soon as you hear contradictions.\n5. Choose and note your answer immediately.",
+          "proTricks": "Read the options before the stem – this shows you exactly what the examiner is testing (fact, number, opinion). Underline keywords, but circle the traps too. Only a senior examiner would tell you this: the correct answer almost always comes right after a very similar-sounding distractor, so listen through the whole sentence before deciding.",
+          "smartTips": "Predict synonyms for every single option before the audio starts. Keep quick mental notes of numbers and dates. Listen to the speaker’s tone – it often separates facts from opinions.",
+          "commonMistakesExplained": "Missing distractors costs thousands of students a full band because they stop at the first keyword they recognise instead of waiting for the full idea – the speaker frequently says something tempting then corrects it. Mis-matching synonyms happens when candidates hunt for exact words; IELTS deliberately paraphrases to test real comprehension, and literal thinkers stay stuck at Band 6.",
+          "masterStrategy": "Train yourself to hunt exclusively for paraphrases, never exact wording. Combine ruthless prediction with instant elimination and you will dominate Multiple Choice."
+        },
+        {
+          "type": "Matching",
+          "timing": "~1.5 min per question",
+          "whatThisQuestionReallyTests": "Matching tests how well you connect spoken ideas to a list of options while following the exact flow of the conversation. It checks your ability to track multiple speakers or topics without losing the sequence.",
+          "timingStrategy": "Give yourself 1.5 minutes per question by reading every statement or option thoroughly in the pre-listening pause. Match as the audio plays – never jump ahead or back.",
+          "stepByStepMethod": "1. Read all options first and paraphrase each in your own words.\n2. Identify the key idea in every statement.\n3. Listen in the exact order the ideas appear.\n4. Note the match the moment you hear the paraphrase.\n5. Use elimination for anything left at the end.",
+          "proTricks": "Identify key ideas first – upgrade: rephrase every statement yourself so your ear is ready. The hidden examiner logic that only top teachers reveal: the options always appear in the same order as the audio, so stay strictly sequential and you will never get lost.",
+          "smartTips": "Matches happen in audio order – use this to your advantage and never skip statements. If one is unclear, leave it and return via elimination.",
+          "commonMistakesExplained": "Skipping statements creates total chaos because the audio is strictly linear. Students who jump around lose the thread and end up with multiple wrong matches – a classic Band 6 trap.",
+          "masterStrategy": "Read everything first, then locate paraphrases in strict audio order. This systematic flow turns Matching from stressful to automatic."
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "title": "Reading",
+      "duration": "60 minutes",
+      "sections": [
+        {
+          "type": "Matching Headings",
+          "timing": "~1.5 min per question",
+          "whatThisQuestionReallyTests": "Matching Headings tests whether you can grasp the central theme of each paragraph and ignore distracting details. It is the purest measure of academic reading skill – seeing the writer’s big picture in dense text.",
+          "timingStrategy": "Spend 1.5 minutes per question by first scanning all headings in under a minute, then skimming paragraphs one by one and matching immediately. Never read the full passage word-for-word.",
+          "stepByStepMethod": "1. Read and understand every heading.\n2. Skim each paragraph, focusing on the first and last sentences.\n3. Choose the heading that captures the whole theme.\n4. Move to the next paragraph.\n5. Eliminate used headings as you go.",
+          "proTricks": "Identify the paragraph main idea first – the pro version: look for repeated concepts and the writer’s opinion, ignore examples. Senior-examiner secret: headings are deliberately jumbled, so never assume order; match purely by theme.",
+          "smartTips": "The text flows in order, so work paragraph by paragraph. Skim only key sentences – this saves minutes and raises accuracy.",
+          "commonMistakesExplained": "Choosing headings that are too specific is the most common Band 6 error. Students fixate on one detail or example instead of the paragraph’s overall message – examiners design exactly these traps to catch detail-obsessed readers.",
+          "masterStrategy": "Skim for the core theme, match to the broadest heading that fits, and ignore everything else. This big-picture approach is what separates Band 8 from everyone else."
+        },
+        {
+          "type": "True/False/Not Given",
+          "timing": "~1 min per question",
+          "whatThisQuestionReallyTests": "True/False/Not Given tests your precision in finding exact information and distinguishing what is stated, contradicted, or completely absent. There is zero room for assumptions or real-world knowledge.",
+          "timingStrategy": "One minute per question: scan for keywords or synonyms, locate the exact sentence, read it twice, then decide. Speed comes from location, accuracy from careful comparison.",
+          "stepByStepMethod": "1. Underline every keyword in the statement.\n2. Scan the passage for synonyms or exact matches.\n3. Read the relevant sentence and the one before/after.\n4. Mark T if supported, F if contradicted, NG if nothing is said.\n5. Never add your own logic.",
+          "proTricks": "Focus on keywords – upgraded: locate the spot first, then compare word-for-word. The examiner trick only Band 9 students know: True statements are often paraphrased; False are direct opposites. Never assume.",
+          "smartTips": "Treat Not Given literally – if the information is not written, it is NG, even if it feels logical. Use synonyms to find locations faster.",
+          "commonMistakesExplained": "Assuming Not Given when information is implied is the classic killer. Students think ‘probably’ means NG, but if the text supports the statement without contradiction it is True. IELTS is brutally literal; over-thinkers lose the band.",
+          "masterStrategy": "Match every statement line-by-line to the text using keywords and synonyms. Decide on what is actually written – nothing more, nothing less. This precision method dominates T/F/NG."
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "title": "Writing",
+      "duration": "60 minutes",
+      "sections": [
+        {
+          "type": "Task 1 (Academic)",
+          "timing": "20 minutes",
+          "whatThisQuestionReallyTests": "Task 1 tests your ability to describe visual data objectively, highlight trends, and compare figures using precise academic English – no opinions allowed.",
+          "timingStrategy": "20 minutes exactly: 3 minutes planning key trends and overview, 15 minutes writing, 2 minutes checking word count and language. Miss the timing and you lose the band.",
+          "stepByStepMethod": "1. Analyse the chart and note 2–3 main trends plus highs/lows.\n2. Paraphrase the prompt in the introduction.\n3. Write a clear overview of the most important features.\n4. Write two body paragraphs grouping similar data.\n5. Use accurate figures and varied vocabulary.",
+          "proTricks": "Plan before writing and use a template – the expert upgrade: always dedicate one full paragraph to the overview. The senior-examiner secret: group data logically (by time or category) rather than describing everything in order.",
+          "smartTips": "Paraphrase the prompt in the very first sentence to prove vocabulary range. Vary trend language – ‘rose sharply’, ‘fluctuated’, ‘reached a peak’ – repetition drops your lexical score instantly.",
+          "commonMistakesExplained": "Copying numbers and labels verbatim shows zero language skill and is penalised heavily. Missing the overview paragraph is fatal for Band 7+ because it proves you cannot see the big picture examiners demand.",
+          "masterStrategy": "Identify the key trends first, paraphrase everything, give a strong overview, then support with grouped data. Follow this structure and you will hit Band 8 in Task 1 every time."
+        },
+        {
+          "type": "Task 2 Essay",
+          "timing": "40 minutes",
+          "whatThisQuestionReallyTests": "Task 2 tests whether you can develop a clear position, support it with logical arguments and examples, and organise ideas coherently – all while staying 100 % on topic.",
+          "timingStrategy": "40 minutes: 5 minutes planning position and outline, 30 minutes writing, 5 minutes editing. Never go under 250 words.",
+          "stepByStepMethod": "1. Analyse the question and choose your position.\n2. Outline introduction, two body paragraphs, conclusion.\n3. Write a paraphrased introduction with clear thesis.\n4. Each body: topic sentence + explanation + example.\n5. Summarise in conclusion without new ideas.",
+          "proTricks": "Outline a 3-paragraph structure – upgrade to four or five if time allows for depth. The authority tip: address every single part of the question or you lose Task Response marks automatically.",
+          "smartTips": "Answer all parts fully. Use a range of linking words (‘furthermore’, ‘on the other hand’, ‘for instance’) to raise coherence to Band 8.",
+          "commonMistakesExplained": "Off-topic content is the fastest way to drop to Band 6 – examiners are ruthless about relevance. A weak conclusion makes the whole essay feel unfinished and prevents higher bands.",
+          "masterStrategy": "Introduce the topic and your position, develop balanced arguments with examples, then conclude strongly. This ‘introduce–argue–conclude’ framework, when fully addressed, is unbeatable."
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "title": "Speaking",
+      "duration": "11-14 minutes",
+      "sections": [
+        {
+          "type": "Part 1 – Introduction & Interview",
+          "timing": "4-5 minutes",
+          "whatThisQuestionReallyTests": "Part 1 tests your natural spoken English on everyday topics – fluency, basic vocabulary range, and grammatical control in short conversational answers.",
+          "timingStrategy": "4–5 minutes: answer each question in 20–30 seconds by giving a direct reply then expanding naturally. Do not rush or give one-word answers.",
+          "stepByStepMethod": "1. Listen carefully to the exact question.\n2. Answer directly with yes/no or opinion.\n3. Expand with one reason or personal example.\n4. Use natural linking and a mix of tenses.\n5. Keep it concise yet informative.",
+          "proTricks": "Prepare 2–3 personal topics – the pro upgrade: build flexible phrases you can adapt. Speak naturally, but the hidden gem: slip in different tenses even in short answers to show range.",
+          "smartTips": "Talk exactly as you would in real life – no memorised scripts. Use a variety of tenses and vocabulary to prove your full ability.",
+          "commonMistakesExplained": "One-word answers give the examiner nothing to assess and kill every band. Frequent hesitation and fillers (‘um’, long pauses) signal low confidence and drop your fluency score immediately.",
+          "masterStrategy": "Answer directly, then expand with a brief example or reason. This simple technique turns short answers into Band 8 performances."
+        },
+        {
+          "type": "Part 2 – Long Turn",
+          "timing": "2 minutes speaking",
+          "whatThisQuestionReallyTests": "Part 2 tests your ability to speak fluently and coherently for two full minutes on one topic, organising ideas and adding details without help.",
+          "timingStrategy": "1 minute preparation + 2 minutes speaking: use every second of prep to note points, then speak non-stop for the full time.",
+          "stepByStepMethod": "1. In the prep minute, note 4–5 points from the cue card.\n2. Start with a short introduction to the topic.\n3. Describe details following the card.\n4. Explain feelings or reasons.\n5. Finish with a personal opinion if time remains.",
+          "proTricks": "Use the cue card structure – smarter: follow the bullets but add extra personal stories. Senior-examiner secret: prepare enough material to speak exactly two minutes – never stop early.",
+          "smartTips": "Speak continuously for the full two minutes. Weave in your personal opinion to show depth and personality.",
+          "commonMistakesExplained": "Running out of ideas midway happens when notes are too short – you repeat or go silent, destroying fluency. Repeating the same words shows limited vocabulary and caps your lexical score.",
+          "masterStrategy": "Describe, explain, give a real example, and conclude using the cue card as your guide. This complete structure fills the time and hits every criterion for Band 8+."
+        }
+      ]
+    }
+  ],
+  "bandScores": [
+    { "band": 9, "description": "Expert user" },
+    { "band": 8, "description": "Very good user" },
+    { "band": 7, "description": "Good user" },
+    { "band": 6, "description": "Competent user" },
+    { "band": 5, "description": "Modest user" },
+    { "band": 4, "description": "Limited user" },
+    { "band": 3, "description": "Extremely limited user" },
+    { "band": 2, "description": "Intermittent user" },
+    { "band": 1, "description": "Non-user" },
+    { "band": 0, "description": "Did not attempt the test" }
+  ],
+  "finalStrategy": [
+    "Set a realistic daily study schedule of 2–3 focused hours and treat it like a professional commitment – irregular practice is the number one reason talented students stay at Band 6.",
+    "Practice every module under strict timed conditions so that exam pressure becomes normal and your timing becomes automatic.",
+    "Review every single mistake using the master strategies above – understanding exactly why you failed is far more powerful than simply noting the error.",
+    "Take one full mock test every week under real exam conditions, then analyse your performance band by band to see genuine progress.",
+    "Focus first on your weakest question types with targeted practice – this surgical approach produces the fastest and biggest band jumps."
+  ]
+}
