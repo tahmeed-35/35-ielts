@@ -1,7 +1,7 @@
 import guruImg from '../assets/guru-tahyee.png';
 
 export default function Footer() {
-  const whatsappNumber = '8801XXXXXXXXX'; // Replace with actual number
+  const whatsappNumber = '8801735699748'; 
   const whatsappMsg = encodeURIComponent('Hello, I would like to book a 1-on-1 IELTS consultation.');
 
   return (
@@ -74,7 +74,7 @@ export default function Footer() {
 
             {/* LinkedIn */}
             <a
-              href="https://linkedin.com"
+              href="https://www.linkedin.com/in/awise-tahmid/"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-4 py-3 rounded-xl text-sm font-semibold transition-all duration-300"
